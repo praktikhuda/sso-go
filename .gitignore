@@ -1,0 +1,38 @@
+# --- Antigravity Brain Guard ---
+.pheee/
+
+# --- Environment & Secrets Guard ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# --- Node / Nuxt / React ---
+node_modules/
+.nuxt/
+.next/
+.output/
+.nitro/
+dist/
+.cache/
+
+# --- Python FastAPI ---
+__pycache__/
+.venv/
+venv/
+*.pyc
+
+# --- Mobile Flutter & Kotlin ---
+.dart_tool/
+.gradle/
+build/
+
+# --- Golang ---
+bin/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+/main
