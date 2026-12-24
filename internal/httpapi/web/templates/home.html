@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Akun · SSO</title>
+<link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+<main class="wrap">
+  <section class="card" aria-labelledby="judul">
+    <h1 id="judul">Akun SSO</h1>
+    <p class="muted">Masuk sebagai</p>
+    <p class="who">{{.User.Email}}</p>
+    <form method="post" action="/logout">
+      <input type="hidden" name="csrf" value="{{.CSRF}}">
+      <button type="submit" class="secondary">Keluar</button>
+    </form>
+  </section>
+</main>
+</body>
+</html>
